@@ -24,3 +24,10 @@ Responsible the status of replica sets and ensure the desired no of pods in repl
 <img width="409" alt="image" src="https://github.com/user-attachments/assets/2863177c-6de0-42af-b246-4ca28078faf4">
 
 **ALL THE CONTROLLERS are in CONTROLLER MANAGER**
+
+**KUBE-SCHEDULER**
+Scheduler decides PODs on nodes by specific criteria. It looks at each and finds the NODE. Scheduler goes through two phases.
+**FILTER NODE**:
+Scheduler flushes Nodes that DO NOT fit the profile. Rejects the nodes that do not have compute.
+**RANKS NODE:**
+Scheduler also ranks the Nodes, uses priority function. Calculates the amount of resources after placing the POD.
