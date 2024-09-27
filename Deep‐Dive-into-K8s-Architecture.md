@@ -31,3 +31,5 @@ Scheduler decides PODs on nodes by specific criteria. It looks at each and finds
 Scheduler flushes Nodes that DO NOT fit the profile. Rejects the nodes that do not have compute.
 **RANKS NODE:**
 Scheduler also ranks the Nodes, uses priority function. Calculates the amount of resources after placing the POD.
+
+<img width="593" alt="image" src="https://github.com/user-attachments/assets/fb4d8f58-6f2a-4099-9a19-c055d64f8824">
