@@ -11,3 +11,16 @@ Kubelet then creates the POD on the node and instructs the CRI to deploy the app
 kubeAPI server setup using kubeadmin
 Kubeadmin deploys api server as a POD in Kube-system ns
 In non-kubeadmin setup, we can inspect by viewing the kube api server service
+
+**KUBE CONTROLLER MANAGER**
+Controller is a process continuously monitoring the state of various states. 
+**Node-Controller**: Monitors the status of Nodes and keeps app running via api-server. 
+This controller checks the status of nodes every 5seconds(NODE MONITOR PERIOD), if it stops receiving the heartbeat from node, node is unreachable, but it waits for 40 seconds(NODE MONITOR GRACE PERIOD) tomark itunreachable.
+After marked unreachable, it gives 5min(**POD EVICTION TIMEOUT**) for it to come back up. Else, it removes the POD assigned to unreachable node and provisions on healthy node if pods are part of replicaset
+
+**REPLICATION CONTROLLER**
+Responsible the status of replica sets and ensure the desired no of pods in replicasets
+
+<img width="409" alt="image" src="https://github.com/user-attachments/assets/2863177c-6de0-42af-b246-4ca28078faf4">
+
+**ALL THE CONTROLLERS are in CONTROLLER MANAGER**
