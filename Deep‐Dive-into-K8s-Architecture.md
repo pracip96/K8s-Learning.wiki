@@ -33,3 +33,7 @@ Scheduler flushes Nodes that DO NOT fit the profile. Rejects the nodes that do n
 Scheduler also ranks the Nodes, uses priority function. Calculates the amount of resources after placing the POD.
 
 <img width="593" alt="image" src="https://github.com/user-attachments/assets/fb4d8f58-6f2a-4099-9a19-c055d64f8824">
+
+**KUBELET**
+
+Kubelet in worker node,regists the node with the k8s cluster. WHen it receives a req to load a pod, it req the CRE(docker)to pull the image and run the instance. Kubelet then continous the status of the pod and reports to the kube api server on timely basis
