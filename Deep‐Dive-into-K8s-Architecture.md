@@ -36,4 +36,14 @@ Scheduler also ranks the Nodes, uses priority function. Calculates the amount of
 
 **KUBELET**
 
-Kubelet in worker node,regists the node with the k8s cluster. WHen it receives a req to load a pod, it req the CRE(docker)to pull the image and run the instance. Kubelet then continous the status of the pod and reports to the kube api server on timely basis
+Kubelet in worker node, registers the node with the k8s cluster. When it receives a req to load a pod, it req the CRE(docker)to pull the image and run the instance. Kubelet then continuous the status of the pod and reports to the KubeApi server on timely basis
+
+**KUBEPROXY**
+Every POD can reach every other POD, this is accomplished by pod n/wing solution to the cluster. A pod n/w is internal vnet expands to all nodes to which pod connect.
+A webappon firts node and db on second node. App can talk to DB pod but there is no guarantee that IP will be same, ever. 
+Better way to access db is service. Service also gets an IP. When ever a POD tries to reach the svc using IP/nam, it forwards the req to DB.
+Service cannot POD n/w because its not a container/ not a interface and just a virtual component in Cluster. this is where kubeproxy comes in.
+Its a process that runs on each node in the k8s cluster. Its job is to look for new services and every time an svc is created, it creates appropraite rules on ecah node to forward traffci to those svc to backend pods. One way is IP tabes rues. 
+
+<img width="471" alt="image" src="https://github.com/user-attachments/assets/8dcceaaa-fb35-42ac-abbc-f3be9a4cb8df">
+
