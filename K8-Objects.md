@@ -24,3 +24,8 @@ K8s service, listens to port on the node and forward req on NODE port to a port 
 
 <img width="599" alt="image" src="https://github.com/user-attachments/assets/6a7f6a93-340c-4782-94d1-887a6c036cd9">
 
+**NAMESPACES**
+
+<img width="532" alt="image" src="https://github.com/user-attachments/assets/78f55533-3d22-453e-932d-9ee628efc494">
+
+Namespaces have their own resource quota
