@@ -28,4 +28,7 @@ K8s service, listens to port on the node and forward req on NODE port to a port 
 
 <img width="532" alt="image" src="https://github.com/user-attachments/assets/78f55533-3d22-453e-932d-9ee628efc494">
 
-Namespaces have their own resource quota
+Namespaces have their own resource quota and can be defined as below:
+
+<img width="653" alt="image" src="https://github.com/user-attachments/assets/f67cf212-7617-4ec1-b385-edf7ac3af0f4">
+
