@@ -35,4 +35,9 @@ To label the nodes, run the below cmd:
 **kubectl label nodes <node_name> <label-key>=<label-value>**
 
 We used single label and selector above.
+
 **To have multiple combinations of the above, such as place pods are L and M sizes or not only on S size, we use NODE-AFFINITY & ANTI-AFFINITY**
+
+**NODE-AFFINITY**
+
+Helps us to Schedule POD on a PARTICULAR NODE
