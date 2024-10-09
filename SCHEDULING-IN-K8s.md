@@ -23,3 +23,16 @@ Also, PODS Do Not get scheduled on MASTER Node, because the MASTER NODE has a TA
 **GENERATION of POD YAML**
 
 **kubectl run <pod_name> --image=<image_name> --dry-run=client -o yaml > pod_definition.yaml**
+
+**NODE-SELECTOR**
+
+In the below image, we are going to place our workload only on the Node01 which is labelled as size:large:
+
+<img width="483" alt="image" src="https://github.com/user-attachments/assets/13495b14-5f3f-4daf-a6d4-f6d4a772d2eb">
+
+
+To label the nodes, run the below cmd:
+**kubectl label nodes <node_name> <label-key>=<label-value>**
+
+We used single label and selector above.
+**To have multiple combinations of the above, such as place pods are L and M sizes or not only on S size, we use NODE-AFFINITY & ANTI-AFFINITY**
