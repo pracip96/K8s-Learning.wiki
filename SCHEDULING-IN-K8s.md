@@ -19,3 +19,7 @@ kubectl taint node node01 app=blue:NoSchedule
 <img width="167" alt="image" src="https://github.com/user-attachments/assets/35422b90-e22b-4b23-b1ee-bffe6dc8987d">
 
 Also, PODS Do Not get scheduled on MASTER Node, because the MASTER NODE has a TAINT
+
+**GENERATION of POD YAML**
+
+**kubectl run <pod_name> --image=<image_name> --dry-run=client -o yaml > pod_definition.yaml**
