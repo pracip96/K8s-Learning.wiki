@@ -41,3 +41,26 @@ We used single label and selector above.
 **NODE-AFFINITY**
 
 Helps us to Schedule POD on a PARTICULAR NODE
+
+<img width="320" alt="image" src="https://github.com/user-attachments/assets/43aa4d78-6ce4-43ab-ae88-18018736138c">
+
+In the below IMAGE, the exists operator checks if there are **LABELS** present on the NODE
+
+Node Affinity Types:
+
+**requiredDuringSchedulingIgnoredDuringExecution**
+**preferredDuringSchedulingIgnoreDUringExecution**
+
+**requiredDuringSchedulingIgnoredDuringExecution**
+When a Node with specified label is not found for node, then the pod will not be scheduled
+
+**preferredDuringSchedulingIgnoreDUringExecution**
+If Pod placement is not crucial, but running is important, then the preferred affinity is useful
+
+What if the Kubernetes Admin removed LABELS on the Nodes, then second part comes into picture **IgnoreDuringExecution**, pods will continue to run on the node
+
+**PLANNED**
+**requiredDuringSchedulingRequiredDuringExecution**
+**preferredDuringSchedulingRequiredDuringExecution**
+
+
