@@ -18,4 +18,4 @@ docker run --entrypoint sleep2.0 ubuntu-sleeper 10
 
 <img width="644" alt="image" src="https://github.com/user-attachments/assets/2abc3e19-a35c-4ef8-9836-75c960b7912f">
 
-
+cmd in pod definition overrides the entrypoint in dockerfile
