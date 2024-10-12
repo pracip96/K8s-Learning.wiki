@@ -9,3 +9,5 @@ These are not controlled by Kube-api server, basically manifests files are place
 Kube api server is ware about this static pod though the pod is not create dby api server with the help of mirror object.
 
 _**STATIC PODS can be found by the name, they would be concatenated by the node they are on**_
+ 
+STATIC POD file/directory is present on the HOST. It can be configured as **pod-manifest-file** defined as service. Else, it can be set in **kubeconfig.yaml** using config option and define a staticPodPath
