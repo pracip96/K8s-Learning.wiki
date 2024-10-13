@@ -62,3 +62,9 @@ We secure transfer the symmetric key over internet with **ASYMMETRIC Encryption*
 openssl genrsa -out my-bank.key 1024, this generates a private and public key 
 
 
+<img width="338" alt="image" src="https://github.com/user-attachments/assets/3f0a9d21-e53a-4525-aca0-d0c22d8b6dae">
+
+When user first access data from web server, using https, he gets the public key from the server. Since hacker sniffs th traffic, he will get the traffic public key. 
+
+Users browser then encrypts the symmetric key using pub key provided by server. User sends this to the server. hacker also get this copy.
+server uses private key to decrypt the message and retrive the symmetric key from it, however does not have this private key to decrypt and get the symmetric key
