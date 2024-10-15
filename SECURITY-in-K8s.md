@@ -68,3 +68,21 @@ When user first access data from web server, using https, he gets the public key
 
 Users browser then encrypts the symmetric key using pub key provided by server. User sends this to the server. hacker also get this copy.
 server uses private key to decrypt the message and retrive the symmetric key from it, however does not have this private key to decrypt and get the symmetric key
+
+CA
+We generate a CSR, using the public key and domain name.
+
+<img width="425" alt="image" src="https://github.com/user-attachments/assets/0c351bd5-2d0c-4b3a-ab99-6721a4af1f6a">
+
+CA Authorities, verifies the details, they sign and send it back
+
+How to determine if CA is legitimate?
+CAs have pub and private keys. They sign the cert usin the private key, pub key of cas is in browser, browser using this pub key to validate the cert was signed by ca
+
+TO ENCRYPT MESSAGES, WE USE ASYMMETRIC ENCRYPTION WITH A PAIR OF PUB AND PRI KEY
+ADMIN USES PAIR OF KEY SECURE SSH CONNECTIVITY TO THE SERVER 
+
+SERVER SENDS CSR TO CA, CA USES PRIV EY TO SIGN CSR, SIGNED CERT IS SENT BACK TO THE SERVER AND SERVER CONFIGURES THE WEB APP, WHENEVER USER ACCESS THE WEB APP, SERVER FIRST SENDS CERT WITH ITS PUB KEY, USER BROWSER READS CERT AND USES CA PUB KEY TO VALIDATE & RETRIEVE THE SERVER PUB KEY AND GENERATES A SYMM KEY IT USES FOR COMM. SYMM KEY IS ECRYPTED USING SERVER PUB KEY AND SENT TO SERVER, SERVER USES ITS PRI KEY TO DECREPYT THE MESSGAE AND RETRIVE THE SYMM KEY
+
+AN ADMIN USES PAIR OF KEYS TO SECURE CONNECTIVITY TO THE SERVER
+SERVER USES PAIR OF KEY TO SECURE HTTPS TRAFFIC
