@@ -29,3 +29,9 @@ Talks with apiserver
 kube-proxy.crt and kube-proxy.key
 
 <img width="545" alt="image" src="https://github.com/user-attachments/assets/4c84b151-a8ac-4eef-996e-5d9f75ea51be">
+
+
+<img width="678" alt="image" src="https://github.com/user-attachments/assets/0e177bf8-4e22-44dc-925a-4c5a55a0bf9a">
+
+
+**ADMIN USER**
